@@ -1,0 +1,2457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator - Free Online GPA Calculator & Planner</title>
+    <meta name="description" content="Free online GPA calculator with weighted/unweighted modes, target GPA planner, grade converter, and progress tracking. Calculate semester and cumulative GPA instantly.">
+    <meta name="keywords" content="GPA calculator, grade point average, weighted GPA, unweighted GPA, target GPA planner, academic tool">
+    <link rel="canonical" href="https://gpacalc.app/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gpacalc.app/">
+    <meta property="og:title" content="GPA Calculator - Free Online GPA Calculator & Planner">
+    <meta property="og:description" content="Free online GPA calculator with weighted/unweighted modes, target GPA planner, grade converter, and progress tracking. Calculate semester and cumulative GPA instantly.">
+    <meta property="og:image" content="https://gpacalc.app/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gpacalc.app/">
+    <meta property="twitter:title" content="GPA Calculator - Free Online GPA Calculator & Planner">
+    <meta property="twitter:description" content="Free online GPA calculator with weighted/unweighted modes, target GPA planner, grade converter, and progress tracking. Calculate semester and cumulative GPA instantly.">
+    <meta property="twitter:image" content="https://gpacalc.app/og-image.png">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiR1BBIENhbGN1bGF0b3IiLCJzaG9ydF9uYW1lIjoiR1BBIENhbGMiLCJzdGFydF91cmwiOiIvIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiI2ZmZmZmZiIsInRoZW1lX2NvbG9yIjoiIzAwMDAwMCIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTV6TXlVdU9YSm5Mekl3TURBdmMzWm5JaUIzYVdSMGFEMGlNalEwSWlCb1pXbG5hSFE5SWpJME5DSWdhV1E5SW1salo2OXVJajQ4Y21WamRDQjNhV1IwYUQwaU1qUTBJaUJvWldsbmFIUTlJakl6TkNJZ1ptbHNiRDBpSXpBd01EQXdNQ0lnY25nOUlqRXlJaTgrUEhSbGVIUWdlRDBpTVRJeUlpQjVQU0l4TWpBaUlHWnBiR3c5SWlOblpuWm1abVlpSUhSbGVIUXRZVzVqYUc5eVBTSnRhV1JrYkdVaUlHWnZiblF0YzJsNlpUMGlNalFpUGtkUVFUd3ZkR1Y0ZEQ0OEwzTjJaejQ4SWlCemFYcGxjejBpTWpRMGVESTBOQ0k5TnpJeE5EWkJOU0lnWW1GamEyZHliM1Z1WkQwaUkyWm1abVptWmlJZ2RHaGxiV1V0WTI5c2IzSTlJaU13TURBd01EQXdJaj1OREZJSUVGTlRSa1VSRUZ1ZXlOeU1UQW1kVUV0UXpNeU9FQkJaVkFCQ1pERXJJU1JMNkYwVVFBcVJCQVFacEVBRkJrUlJEWHpXRTlEUVVGQVl3a3JjZUpCMXJGU3BURGdDUUFBQUJrakVRVlFBK3V3Qj1QRmhsUkVFQUE9IiwiaWQiOiJhcHAtaWNvbiIsInNpemVzIjoiNTEyeDUxMiIsInR5cGUiOiJpbWFnZS9zdmcreG1sIn1dfQ==">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "GPA Calculator",
+          "description": "Free online GPA calculator with weighted/unweighted modes, target GPA planner, grade converter, and progress tracking.",
+          "url": "https://gpacalc.app/",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web Browser",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": [
+            "GPA Calculation",
+            "Weighted and Unweighted Modes",
+            "Target GPA Planning",
+            "Grade Converter",
+            "Progress Tracking",
+            "Export to PDF/CSV"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the difference between weighted and unweighted GPA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Unweighted GPA treats all courses equally on a 4.0 scale. Weighted GPA gives additional points to advanced courses like AP, IB, or Honors classes, typically adding 0.5-1.0 points to the grade."
+              }
+            },
+            {
+              "@type": "Question", 
+              "name": "How do I calculate my target GPA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enter your goal GPA and the number of credits you plan to take. The calculator will show what average grade you need to achieve your target."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I save my GPA calculations?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, you can save snapshots of your calculations to track progress over time. All data is stored locally in your browser."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+    /* === CSS VARIABLES & THEME === */
+    :root {
+        --bg-primary: #ffffff;
+        --bg-secondary: #f8f9fa;
+        --bg-card: #ffffff;
+        --text-primary: #000000;
+        --text-secondary: #666666;
+        --text-muted: #999999;
+        --border-color: #e0e0e0;
+        --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.15);
+        --focus-ring: 0 0 0 3px rgba(0, 0, 0, 0.1);
+        --radius: 14px;
+        --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    [data-theme="dark"] {
+        --bg-primary: #000000;
+        --bg-secondary: #0a0a0a;
+        --bg-card: #111111;
+        --text-primary: #ffffff;
+        --text-secondary: #cccccc;
+        --text-muted: #888888;
+        --border-color: #333333;
+        --shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+        --shadow-hover: 0 6px 16px rgba(255, 255, 255, 0.15);
+        --focus-ring: 0 0 0 3px rgba(255, 255, 255, 0.2);
+    }
+
+    /* === RESET & BASE === */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        background: var(--bg-primary);
+        color: var(--text-primary);
+        line-height: 1.6;
+        transition: var(--transition);
+    }
+
+    /* === LAYOUT === */
+    .container {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .main-content {
+        min-height: 100vh;
+        padding: 20px 0;
+    }
+
+    /* === HEADER === */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 40px;
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text-primary);
+        text-decoration: none;
+    }
+
+    .theme-toggle {
+        background: var(--bg-card);
+        border: 2px solid var(--border-color);
+        border-radius: var(--radius);
+        padding: 8px 16px;
+        cursor: pointer;
+        transition: var(--transition);
+        font-size: 14px;
+        color: var(--text-primary);
+    }
+
+    .theme-toggle:hover {
+        box-shadow: var(--shadow-hover);
+    }
+
+    .theme-toggle:focus {
+        outline: none;
+        box-shadow: var(--focus-ring);
+    }
+
+    /* === CARDS === */
+    .card {
+        background: var(--bg-card);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        margin-bottom: 24px;
+        overflow: hidden;
+        transition: var(--transition);
+    }
+
+    .card:hover {
+        box-shadow: var(--shadow-hover);
+    }
+
+    .card-header {
+        padding: 24px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .card-body {
+        padding: 24px;
+    }
+
+    .card-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: var(--text-primary);
+    }
+
+    .card-subtitle {
+        color: var(--text-secondary);
+        font-size: 14px;
+    }
+
+    /* === TABS === */
+    .tabs {
+        display: flex;
+        margin-bottom: 24px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .tab {
+        flex: 1;
+        padding: 16px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-secondary);
+    }
+
+    .tab.active {
+        color: var(--text-primary);
+        border-bottom: 2px solid var(--text-primary);
+    }
+
+    .tab:hover {
+        background: var(--bg-secondary);
+    }
+
+    .tab:focus {
+        outline: none;
+        box-shadow: var(--focus-ring);
+    }
+
+    /* === TAB PANELS === */
+    .tab-panel {
+        display: none;
+    }
+
+    .tab-panel.active {
+        display: block;
+    }
+
+    /* === FORM ELEMENTS === */
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: var(--text-primary);
+    }
+
+    .form-input,
+    .form-select {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid var(--border-color);
+        border-radius: 8px;
+        background: var(--bg-card);
+        color: var(--text-primary);
+        font-size: 16px;
+        transition: var(--transition);
+    }
+
+    .form-input:focus,
+    .form-select:focus {
+        outline: none;
+        border-color: var(--text-primary);
+        box-shadow: var(--focus-ring);
+    }
+
+    .form-input::placeholder {
+        color: var(--text-muted);
+    }
+
+    /* === BUTTONS === */
+    .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        background: var(--text-primary);
+        color: var(--bg-primary);
+        border: 2px solid var(--text-primary);
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+        transition: var(--transition);
+        text-align: center;
+    }
+
+    .btn:hover {
+        background: var(--bg-primary);
+        color: var(--text-primary);
+    }
+
+    .btn:focus {
+        outline: none;
+        box-shadow: var(--focus-ring);
+    }
+
+    .btn-secondary {
+        background: var(--bg-primary);
+        color: var(--text-primary);
+        border-color: var(--border-color);
+    }
+
+    .btn-secondary:hover {
+        background: var(--text-primary);
+        color: var(--bg-primary);
+        border-color: var(--text-primary);
+    }
+
+    .btn-sm {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+
+    /* === TOGGLE SWITCH === */
+    .toggle {
+        position: relative;
+        display: inline-block;
+        width: 60px;
+        height: 32px;
+    }
+
+    .toggle-input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+    .toggle-slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--border-color);
+        transition: var(--transition);
+        border-radius: 32px;
+    }
+
+    .toggle-slider:before {
+        position: absolute;
+        content: "";
+        height: 24px;
+        width: 24px;
+        left: 4px;
+        bottom: 4px;
+        background: var(--bg-card);
+        transition: var(--transition);
+        border-radius: 50%;
+    }
+
+    .toggle-input:checked + .toggle-slider {
+        background: var(--text-primary);
+    }
+
+    .toggle-input:checked + .toggle-slider:before {
+        transform: translateX(28px);
+    }
+
+    .toggle-input:focus + .toggle-slider {
+        box-shadow: var(--focus-ring);
+    }
+
+    /* === TABLE === */
+    .table-responsive {
+        overflow-x: auto;
+        margin-bottom: 20px;
+    }
+
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .table th,
+    .table td {
+        padding: 12px 8px;
+        text-align: left;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .table th {
+        font-weight: 600;
+        color: var(--text-primary);
+        background: var(--bg-secondary);
+    }
+
+    .table td {
+        color: var(--text-secondary);
+    }
+
+    .table input,
+    .table select {
+        border: 1px solid var(--border-color);
+        padding: 6px 8px;
+        border-radius: 4px;
+        background: var(--bg-card);
+        color: var(--text-primary);
+        font-size: 14px;
+    }
+
+    /* === RESULTS === */
+    .results-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-bottom: 24px;
+    }
+
+    .result-item {
+        text-align: center;
+        padding: 24px;
+        background: var(--bg-secondary);
+        border-radius: var(--radius);
+    }
+
+    .result-value {
+        font-size: 36px;
+        font-weight: 700;
+        color: var(--text-primary);
+        margin-bottom: 8px;
+    }
+
+    .result-label {
+        font-size: 14px;
+        color: var(--text-secondary);
+    }
+
+    .result-status {
+        font-size: 18px;
+        margin-top: 16px;
+        padding: 12px;
+        background: var(--bg-card);
+        border-radius: 8px;
+    }
+
+    /* === CONVERTER === */
+    .converter-grid {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        gap: 16px;
+        align-items: center;
+    }
+
+    .converter-arrow {
+        font-size: 20px;
+        color: var(--text-secondary);
+    }
+
+    /* === HISTORY === */
+    .history-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        margin-bottom: 12px;
+        background: var(--bg-card);
+    }
+
+    .history-info {
+        flex: 1;
+    }
+
+    .history-name {
+        font-weight: 500;
+        color: var(--text-primary);
+        margin-bottom: 4px;
+    }
+
+    .history-meta {
+        font-size: 12px;
+        color: var(--text-muted);
+    }
+
+    .history-actions {
+        display: flex;
+        gap: 8px;
+    }
+
+    /* === CHART === */
+    .chart-container {
+        margin: 24px 0;
+        text-align: center;
+    }
+
+    .chart-canvas {
+        max-width: 100%;
+        border-radius: 8px;
+        background: var(--bg-card);
+    }
+
+    /* === FAQ === */
+    .faq-item {
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        margin-bottom: 12px;
+        overflow: hidden;
+    }
+
+    .faq-question {
+        width: 100%;
+        padding: 16px;
+        background: var(--bg-card);
+        border: none;
+        text-align: left;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 500;
+        color: var(--text-primary);
+        transition: var(--transition);
+    }
+
+    .faq-question:hover {
+        background: var(--bg-secondary);
+    }
+
+    .faq-answer {
+        padding: 0 16px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        background: var(--bg-secondary);
+    }
+
+    .faq-answer.open {
+        padding: 16px;
+        max-height: 200px;
+    }
+
+    /* === CREATIVE ENHANCEMENTS === */
+    .gpa-gauge {
+        position: relative;
+        width: 160px;
+        height: 160px;
+        margin: 0 auto;
+    }
+
+    .gauge-svg {
+        width: 100%;
+        height: 100%;
+        transform: rotate(-90deg);
+    }
+
+    .gauge-bg {
+        fill: none;
+        stroke: var(--border-color);
+        stroke-width: 8;
+        opacity: 0.3;
+    }
+
+    .gauge-progress {
+        fill: none;
+        stroke: var(--text-primary);
+        stroke-width: 8;
+        stroke-linecap: round;
+        transition: stroke-dasharray 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .gauge-center {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+    }
+
+    .gauge-value {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--text-primary);
+        margin-bottom: 4px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .gauge-label {
+        font-size: 12px;
+        color: var(--text-secondary);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Floating Action Buttons */
+    .fab-container {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 1000;
+    }
+
+    .fab {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: var(--text-primary);
+        color: var(--bg-primary);
+        border: none;
+        cursor: pointer;
+        margin-bottom: 12px;
+        box-shadow: var(--shadow-hover);
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+    }
+
+    .fab:hover {
+        transform: scale(1.1) rotate(5deg);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .fab:active {
+        transform: scale(0.95);
+    }
+
+    /* Animated Background */
+    .animated-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        opacity: 0.03;
+        background: radial-gradient(circle at 20% 50%, var(--text-primary) 2px, transparent 2px),
+                    radial-gradient(circle at 80% 50%, var(--text-primary) 1px, transparent 1px),
+                    radial-gradient(circle at 40% 20%, var(--text-primary) 1px, transparent 1px);
+        background-size: 80px 80px, 100px 100px, 120px 120px;
+        animation: float-bg 25s ease-in-out infinite;
+    }
+
+    @keyframes float-bg {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        33% { transform: translateY(-15px) rotate(1deg); }
+        66% { transform: translateY(-8px) rotate(-0.5deg); }
+    }
+
+    /* Achievement Badges */
+    .achievement-badge {
+        display: inline-block;
+        padding: 6px 12px;
+        background: var(--text-primary);
+        color: var(--bg-primary);
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        margin: 4px;
+        opacity: 0;
+        transform: scale(0);
+        animation: badge-pop 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+    }
+
+    @keyframes badge-pop {
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    /* Course Templates */
+    .course-templates {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+    .template-btn {
+        padding: 8px 16px;
+        background: var(--bg-secondary);
+        border: 2px dashed var(--border-color);
+        border-radius: 8px;
+        cursor: pointer;
+        transition: var(--transition);
+        font-size: 14px;
+        color: var(--text-secondary);
+    }
+
+    .template-btn:hover {
+        background: var(--text-primary);
+        color: var(--bg-primary);
+        border-style: solid;
+        transform: translateY(-2px);
+    }
+
+    /* Enhanced Results */
+    .enhanced-results {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .enhanced-results::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(0,0,0,0.05) 0%, transparent 70%);
+        animation: result-glow 4s ease-in-out infinite;
+        pointer-events: none;
+    }
+
+    @keyframes result-glow {
+        0%, 100% { transform: rotate(0deg) scale(1); opacity: 0; }
+        50% { transform: rotate(180deg) scale(1.2); opacity: 0.8; }
+    }
+
+    /* Course Row Animations */
+    .course-row {
+        opacity: 0;
+        transform: translateX(-20px);
+        animation: slide-in 0.4s ease-out forwards;
+    }
+
+    @keyframes slide-in {
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .course-row:hover {
+        background: var(--bg-secondary);
+        transform: translateX(4px);
+        transition: var(--transition);
+    }
+
+    /* Quick Calculator Widget */
+    .quick-calc {
+        position: fixed;
+        bottom: 100px;
+        right: 24px;
+        width: 280px;
+        background: var(--bg-card);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-hover);
+        padding: 20px;
+        transform: translateX(320px);
+        transition: transform 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        z-index: 999;
+    }
+
+    .quick-calc.active {
+        transform: translateX(0);
+    }
+
+    .quick-calc-title {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: var(--text-primary);
+    }
+
+    /* Celebration Particles */
+    .particle {
+        position: absolute;
+        width: 6px;
+        height: 6px;
+        background: var(--text-primary);
+        border-radius: 50%;
+        pointer-events: none;
+        animation: particle-float 2s ease-out forwards;
+    }
+
+    @keyframes particle-float {
+        0% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        100% {
+            opacity: 0;
+            transform: translateY(-100px) scale(0.3);
+        }
+    }
+
+    /* UTILITIES */
+    .text-center {
+        text-align: center;
+    }
+
+    .text-right {
+        text-align: right;
+    }
+
+    .mt-4 {
+        margin-top: 24px;
+    }
+
+    .mb-4 {
+        margin-bottom: 24px;
+    }
+
+    .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 768px) {
+        .container {
+            padding: 0 16px;
+        }
+
+        .header {
+            margin-bottom: 24px;
+        }
+
+        .logo {
+            font-size: 24px;
+        }
+
+        .tabs {
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        .tab {
+            min-width: 100px;
+        }
+
+        .table th,
+        .table td {
+            padding: 8px 4px;
+            font-size: 14px;
+        }
+
+        .converter-grid {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        .converter-arrow {
+            transform: rotate(90deg);
+        }
+
+        .history-item {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .history-actions {
+            width: 100%;
+            justify-content: flex-end;
+        }
+    }
+
+    /* === HIGH CONTRAST FOCUS === */
+    @media (prefers-contrast: high) {
+        :root {
+            --focus-ring: 0 0 0 3px rgba(0, 0, 0, 0.3);
+        }
+
+        [data-theme="dark"] {
+            --focus-ring: 0 0 0 3px rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    /* === REDUCED MOTION === */
+    @media (prefers-reduced-motion: reduce) {
+        * {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <div class="animated-bg"></div>
+    <div class="container">
+        <header class="header">
+            <a href="/" class="logo">GPA Calc</a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="theme-text">🌙 Dark</span>
+            </button>
+        </header>
+
+        <main class="main-content">
+            <!-- Navigation Tabs -->
+            <nav class="tabs" role="tablist">
+                <button class="tab active" role="tab" aria-selected="true" aria-controls="calculator-panel" id="calculator-tab">
+                    Calculator
+                </button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="planner-panel" id="planner-tab">
+                    Target Planner
+                </button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="history-panel" id="history-tab">
+                    History
+                </button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="converter-panel" id="converter-tab">
+                    Converter
+                </button>
+            </nav>
+
+            <!-- Calculator Panel -->
+            <div class="tab-panel active" id="calculator-panel" role="tabpanel" aria-labelledby="calculator-tab">
+                <div class="card">
+                    <div class="card-header">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <h1 class="card-title">GPA Calculator</h1>
+                                <p class="card-subtitle">Calculate your semester and cumulative GPA</p>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <label for="gpaMode" class="form-label" style="margin: 0;">Weighted</label>
+                                <div class="toggle">
+                                    <input type="checkbox" id="gpaMode" class="toggle-input" aria-describedby="gpaMode-desc">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                                <div class="sr-only" id="gpaMode-desc">Toggle between weighted and unweighted GPA calculation</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table" id="gradesTable" role="table" aria-label="Course grades input table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Course Name</th>
+                                        <th scope="col">Credit Hours</th>
+                                        <th scope="col">Grade</th>
+                                        <th scope="col" id="weightColumn" style="display: none;">Course Type</th>
+                                        <th scope="col">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="gradesTableBody">
+                                    <!-- Dynamic rows will be inserted here -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Course Templates -->
+                        <div class="course-templates">
+                            <button class="template-btn" onclick="addCourseTemplate('science')">🧪 Science</button>
+                            <button class="template-btn" onclick="addCourseTemplate('math')">🔢 Math</button>
+                            <button class="template-btn" onclick="addCourseTemplate('english')">📚 English</button>
+                            <button class="template-btn" onclick="addCourseTemplate('elective')">✨ Elective</button>
+                        </div>
+
+                        <div style="display: flex; gap: 12px; margin-bottom: 24px;">
+                            <button class="btn btn-secondary" id="addRowBtn" aria-describedby="addRow-desc">
+                                + Add Course
+                            </button>
+                            <div class="sr-only" id="addRow-desc">Add a new course row to the table</div>
+                        </div>
+
+                        <!-- Enhanced Results -->
+                        <div class="results-grid enhanced-results">
+                            <div class="result-item">
+                                <div class="gpa-gauge">
+                                    <svg class="gauge-svg">
+                                        <circle class="gauge-bg" cx="80" cy="80" r="70"></circle>
+                                        <circle class="gauge-progress" id="gpaGaugeProgress" cx="80" cy="80" r="70" stroke-dasharray="0 440"></circle>
+                                    </svg>
+                                    <div class="gauge-center">
+                                        <div class="gauge-value" id="semesterGPA" aria-live="polite">0.00</div>
+                                        <div class="gauge-label">GPA</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-value" id="totalCredits" aria-live="polite">0</div>
+                                <div class="result-label">Total Credits</div>
+                                <div id="achievementBadges" style="margin-top: 12px;"></div>
+                            </div>
+                        </div>
+
+                        <div class="result-status" id="gpaStatus" aria-live="polite">
+                            Enter your courses to see your GPA
+                        </div>
+
+                        <!-- Export Options -->
+                        <div style="display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap;">
+                            <button class="btn btn-secondary btn-sm" id="exportPDF">Export PDF</button>
+                            <button class="btn btn-secondary btn-sm" id="exportCSV">Export CSV</button>
+                            <button class="btn btn-secondary btn-sm" id="shareLink">Copy Link</button>
+                            <button class="btn btn-secondary btn-sm" id="saveSnapshot">Save Snapshot</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Target Planner Panel -->
+            <div class="tab-panel" id="planner-panel" role="tabpanel" aria-labelledby="planner-tab">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Target GPA Planner</h2>
+                        <p class="card-subtitle">Plan what grades you need to achieve your target GPA</p>
+                    </div>
+                    <div class="card-body">
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 24px;">
+                            <div class="form-group">
+                                <label for="currentGPA" class="form-label">Current GPA</label>
+                                <input type="number" id="currentGPA" class="form-input" placeholder="3.50" min="0" max="4" step="0.01">
+                            </div>
+                            <div class="form-group">
+                                <label for="currentCredits" class="form-label">Current Credits</label>
+                                <input type="number" id="currentCredits" class="form-input" placeholder="60" min="0" step="1">
+                            </div>
+                            <div class="form-group">
+                                <label for="targetGPA" class="form-label">Target GPA</label>
+                                <input type="number" id="targetGPA" class="form-input" placeholder="3.70" min="0" max="4" step="0.01">
+                            </div>
+                            <div class="form-group">
+                                <label for="upcomingCredits" class="form-label">Upcoming Credits</label>
+                                <input type="number" id="upcomingCredits" class="form-input" placeholder="15" min="1" step="1">
+                            </div>
+                        </div>
+
+                        <button class="btn" id="calculateTarget">Calculate Required Grade</button>
+
+                        <div id="targetResult" class="result-status" style="margin-top: 24px; display: none;" aria-live="polite">
+                            <!-- Target calculation result will appear here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History Panel -->
+            <div class="tab-panel" id="history-panel" role="tabpanel" aria-labelledby="history-tab">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">GPA History</h2>
+                        <p class="card-subtitle">Track your academic progress over time</p>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="gpaChart" class="chart-canvas" width="600" height="300" aria-label="GPA progression chart"></canvas>
+                        </div>
+
+                        <div id="historyList">
+                            <!-- History items will be inserted here -->
+                        </div>
+
+                        <div style="display: flex; gap: 12px; margin-top: 24px;">
+                            <button class="btn btn-secondary" id="exportHistory">Export History</button>
+                            <button class="btn btn-secondary" id="importHistory">Import History</button>
+                            <input type="file" id="historyFileInput" accept=".json" style="display: none;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Converter Panel -->
+            <div class="tab-panel" id="converter-panel" role="tabpanel" aria-labelledby="converter-tab">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Grade Converter</h2>
+                        <p class="card-subtitle">Convert between percentage and GPA scales</p>
+                    </div>
+                    <div class="card-body">
+                        <div class="converter-grid">
+                            <div class="form-group">
+                                <label for="percentInput" class="form-label">Percentage</label>
+                                <input type="number" id="percentInput" class="form-input" placeholder="85" min="0" max="100" step="0.1">
+                            </div>
+                            
+                            <div class="converter-arrow">⟷</div>
+                            
+                            <div class="form-group">
+                                <label for="gpaInput" class="form-label">GPA (4.0 Scale)</label>
+                                <input type="number" id="gpaInput" class="form-input" placeholder="3.0" min="0" max="4" step="0.01">
+                            </div>
+                        </div>
+
+                        <!-- Grade Scale Reference -->
+                        <div style="margin-top: 32px;">
+                            <h3 class="card-title" style="margin-bottom: 16px;">Grade Scale Reference</h3>
+                            <div class="table-responsive">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>Letter Grade</th>
+                                            <th>GPA Points</th>
+                                            <th>Percentage Range</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>A+</td><td>4.0</td><td>97-100%</td></tr>
+                                        <tr><td>A</td><td>4.0</td><td>93-96%</td></tr>
+                                        <tr><td>A-</td><td>3.7</td><td>90-92%</td></tr>
+                                        <tr><td>B+</td><td>3.3</td><td>87-89%</td></tr>
+                                        <tr><td>B</td><td>3.0</td><td>83-86%</td></tr>
+                                        <tr><td>B-</td><td>2.7</td><td>80-82%</td></tr>
+                                        <tr><td>C+</td><td>2.3</td><td>77-79%</td></tr>
+                                        <tr><td>C</td><td>2.0</td><td>73-76%</td></tr>
+                                        <tr><td>C-</td><td>1.7</td><td>70-72%</td></tr>
+                                        <tr><td>D+</td><td>1.3</td><td>67-69%</td></tr>
+                                        <tr><td>D</td><td>1.0</td><td>65-66%</td></tr>
+                                        <tr><td>F</td><td>0.0</td><td>0-64%</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <section class="card mt-4">
+                <div class="card-header">
+                    <h2 class="card-title">Frequently Asked Questions</h2>
+                </div>
+                <div class="card-body">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What is the difference between weighted and unweighted GPA?
+                        </button>
+                        <div class="faq-answer">
+                            <p>Unweighted GPA treats all courses equally on a 4.0 scale. Weighted GPA gives additional points to advanced courses like AP, IB, or Honors classes, typically adding 0.5-1.0 points to the grade.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            How do I calculate my target GPA?
+                        </button>
+                        <div class="faq-answer">
+                            <p>Enter your goal GPA and the number of credits you plan to take. The calculator will show what average grade you need to achieve your target.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Can I save my GPA calculations?
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, you can save snapshots of your calculations to track progress over time. All data is stored locally in your browser.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            How accurate is this GPA calculator?
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our calculator uses standard GPA calculation methods. However, different schools may use slightly different grading scales, so always verify with your institution's specific requirements.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Floating Action Buttons -->
+        <div class="fab-container">
+            <button class="fab" onclick="toggleQuickCalc()" title="Quick Calculator" aria-label="Quick Calculator">
+                🧮
+            </button>
+            <button class="fab" onclick="addRandomCourse()" title="Add Random Course" aria-label="Add Random Course">
+                🎲
+            </button>
+            <button class="fab" onclick="celebrateGPA()" title="Celebrate GPA" aria-label="Celebrate GPA">
+                🎉
+            </button>
+        </div>
+        
+        <!-- Quick Calculator Widget -->
+        <div class="quick-calc" id="quickCalc">
+            <div class="quick-calc-title">Quick GPA Check</div>
+            <div class="form-group">
+                <input type="number" id="quickGrade1" placeholder="Grade 1 (0-4)" class="form-input" step="0.1" min="0" max="4" oninput="updateQuickCalc()">
+            </div>
+            <div class="form-group">
+                <input type="number" id="quickGrade2" placeholder="Grade 2 (0-4)" class="form-input" step="0.1" min="0" max="4" oninput="updateQuickCalc()">
+            </div>
+            <div class="form-group">
+                <input type="number" id="quickGrade3" placeholder="Grade 3 (0-4)" class="form-input" step="0.1" min="0" max="4" oninput="updateQuickCalc()">
+            </div>
+            <div class="result-value" id="quickResult" style="font-size: 18px; color: var(--text-primary); text-align: center; margin: 12px 0;">0.00</div>
+            <button class="btn btn-sm" onclick="toggleQuickCalc()" style="width: 100%;">Close</button>
+        </div>
+
+        <footer style="text-align: center; padding: 40px 0; color: var(--text-muted); font-size: 14px;">
+            <p>&copy; 2025 GPA Calculator. All rights reserved. | <a href="#" style="color: var(--text-muted);">Privacy Policy</a></p>
+        </footer>
+    </div>
+
+    <script>
+    // === GLOBAL STATE ===
+    let appState = {
+        semesters: [
+            {
+                id: 1,
+                name: 'Current Semester',
+                courses: []
+            }
+        ],
+        currentSemester: 1,
+        isWeighted: false,
+        history: [],
+        darkMode: false
+    };
+
+    // === GRADE MAPPINGS ===
+    const gradePoints = {
+        'A+': 4.0, 'A': 4.0, 'A-': 3.7,
+        'B+': 3.3, 'B': 3.0, 'B-': 2.7,
+        'C+': 2.3, 'C': 2.0, 'C-': 1.7,
+        'D+': 1.3, 'D': 1.0, 'F': 0.0
+    };
+
+    const gradeOptions = Object.keys(gradePoints);
+    
+    // Course weight types
+    const courseWeights = {
+        'Regular': 1.0,
+        'Honors': 1.5,
+        'AP/IB': 2.0,
+        'College': 1.0
+    };
+    
+    const weightOptions = Object.keys(courseWeights);
+    
+    // Percentage to letter grade conversion
+    const percentageToGrade = {
+        97: 'A+', 93: 'A', 90: 'A-',
+        87: 'B+', 83: 'B', 80: 'B-',
+        77: 'C+', 73: 'C', 70: 'C-',
+        67: 'D+', 65: 'D', 0: 'F'
+    };
+
+    // === INITIALIZATION ===
+    // === HELPER FUNCTIONS ===
+    function getCurrentSemester() {
+        return appState.semesters.find(s => s.id === appState.currentSemester);
+    }
+    
+    function renderSemesterSelector() {
+        const selector = document.getElementById('semesterSelect');
+        if (selector) {
+            selector.innerHTML = appState.semesters.map(sem => 
+                `<option value="${sem.id}" ${sem.id === appState.currentSemester ? 'selected' : ''}">
+                    ${sem.name}
+                </option>`
+            ).join('');
+        }
+    }
+    
+    function switchSemester(semesterId) {
+        appState.currentSemester = parseInt(semesterId);
+        renderCoursesTable();
+        calculateGPA();
+        calculateCumulativeGPA();
+        saveAppState();
+    }
+    
+    function addSemester() {
+        const newId = Math.max(...appState.semesters.map(s => s.id)) + 1;
+        const newSemester = {
+            id: newId,
+            name: `Semester ${newId}`,
+            courses: []
+        };
+        appState.semesters.push(newSemester);
+        appState.currentSemester = newId;
+        
+        renderSemesterSelector();
+        renderCoursesTable();
+        calculateGPA();
+        calculateCumulativeGPA();
+        saveAppState();
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        initializeApp();
+        loadFromURL();
+        registerServiceWorker();
+    });
+
+    function initializeApp() {
+        // Theme initialization
+        const savedTheme = localStorage.getItem('gpaCalc-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        appState.darkMode = savedTheme === 'dark' || (!savedTheme && prefersDark);
+        updateTheme();
+
+        // Load saved data
+        loadAppState();
+        
+        // Initialize with sample data if empty
+        const currentSem = getCurrentSemester();
+        if (currentSem && currentSem.courses && currentSem.courses.length === 0) {
+            currentSem.courses = [
+                { name: 'Mathematics 101', credits: 3, grade: 'A', courseType: 'Regular' },
+                { name: 'English Literature', credits: 4, grade: 'B+', courseType: 'Regular' }
+            ];
+        }
+        
+        // Setup event listeners
+        setupEventListeners();
+        
+        // Initial render
+        renderSemesterSelector();
+        toggleWeightColumn(); // Ensure weight column visibility is set correctly
+        renderCoursesTable();
+        calculateGPA();
+        calculateCumulativeGPA();
+        renderHistory();
+        renderChart();
+    }
+
+    // === THEME MANAGEMENT ===
+    function updateTheme() {
+        document.documentElement.setAttribute('data-theme', appState.darkMode ? 'dark' : 'light');
+        const themeText = document.querySelector('.theme-text');
+        themeText.textContent = appState.darkMode ? '☀️ Light' : '🌙 Dark';
+        localStorage.setItem('gpaCalc-theme', appState.darkMode ? 'dark' : 'light');
+    }
+
+    // === EVENT LISTENERS ===
+    function setupEventListeners() {
+        // Theme toggle
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            appState.darkMode = !appState.darkMode;
+            updateTheme();
+        });
+
+        // Tab navigation
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', (e) => switchTab(e.target.id.replace('-tab', '')));
+        });
+
+        // Weighted/Unweighted toggle
+        document.getElementById('gpaMode').addEventListener('change', (e) => {
+            appState.isWeighted = e.target.checked;
+            toggleWeightColumn();
+            renderCoursesTable();
+            calculateGPA();
+            calculateCumulativeGPA();
+            saveAppState();
+        });
+
+        // Add course row
+        document.getElementById('addRowBtn').addEventListener('click', addCourseRow);
+
+        // Export buttons
+        document.getElementById('exportPDF').addEventListener('click', exportToPDF);
+        document.getElementById('exportCSV').addEventListener('click', exportToCSV);
+        document.getElementById('shareLink').addEventListener('click', generateShareableLink);
+        document.getElementById('saveSnapshot').addEventListener('click', saveSnapshot);
+
+        // Target planner
+        document.getElementById('calculateTarget').addEventListener('click', calculateTargetGPA);
+
+        // Converter
+        document.getElementById('percentInput').addEventListener('input', convertPercentToGPA);
+        document.getElementById('gpaInput').addEventListener('input', convertGPAToPercent);
+        
+        // Semester management
+        const semesterSelect = document.getElementById('semesterSelect');
+        if (semesterSelect) {
+            semesterSelect.addEventListener('change', (e) => switchSemester(e.target.value));
+        }
+        
+        const addSemesterBtn = document.getElementById('addSemesterBtn');
+        if (addSemesterBtn) {
+            addSemesterBtn.addEventListener('click', addSemester);
+        }
+
+        // History
+        document.getElementById('exportHistory').addEventListener('click', exportHistory);
+        document.getElementById('importHistory').addEventListener('click', () => {
+            document.getElementById('historyFileInput').click();
+        });
+        document.getElementById('historyFileInput').addEventListener('change', importHistory);
+
+        // FAQ
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', (e) => toggleFAQ(e.target));
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', handleKeyboardNavigation);
+    }
+
+    // === TAB MANAGEMENT ===
+    function switchTab(tabId) {
+        // Update tab buttons
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.classList.remove('active');
+            tab.setAttribute('aria-selected', 'false');
+        });
+        
+        document.getElementById(tabId + '-tab').classList.add('active');
+        document.getElementById(tabId + '-tab').setAttribute('aria-selected', 'true');
+
+        // Update panels
+        document.querySelectorAll('.tab-panel').forEach(panel => {
+            panel.classList.remove('active');
+        });
+        
+        document.getElementById(tabId + '-panel').classList.add('active');
+
+        // Special handling for history tab
+        if (tabId === 'history') {
+            renderChart();
+        }
+    }
+
+    // === COURSE MANAGEMENT ===
+    function addCourseRow() {
+        const newCourse = {
+            name: '',
+            credits: 3,
+            grade: 'A',
+            courseType: 'Regular'
+        };
+        const currentSem = getCurrentSemester();
+        if (currentSem) {
+            currentSem.courses.push(newCourse);
+            renderCoursesTable();
+            saveAppState();
+        }
+    }
+
+    function removeCourseRow(index) {
+        const currentSem = getCurrentSemester();
+        if (currentSem) {
+            currentSem.courses.splice(index, 1);
+            renderCoursesTable();
+            calculateGPA();
+            saveAppState();
+        }
+    }
+
+    function renderCoursesTable() {
+        const tbody = document.getElementById('gradesTableBody');
+        const currentSem = getCurrentSemester();
+        
+        tbody.innerHTML = '';
+
+        if (currentSem && currentSem.courses) {
+            currentSem.courses.forEach((course, index) => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>
+                        <input type="text" value="${course.name}" 
+                               onchange="updateCourse(${index}, 'name', this.value)"
+                               placeholder="Course name" 
+                               aria-label="Course name for row ${index + 1}">
+                    </td>
+                    <td>
+                        <input type="number" value="${course.credits}" 
+                               onchange="updateCourse(${index}, 'credits', parseFloat(this.value))"
+                               min="0.5" max="10" step="0.5"
+                               aria-label="Credit hours for row ${index + 1}">
+                    </td>
+                    <td>
+                        <select onchange="updateCourse(${index}, 'grade', this.value)"
+                                aria-label="Grade for row ${index + 1}">
+                            ${gradeOptions.map(grade => 
+                                `<option value="${grade}" ${course.grade === grade ? 'selected' : ''}>${grade}</option>`
+                            ).join('')}
+                        </select>
+                    </td>
+                    <td class="weight-column" style="display: ${appState.isWeighted ? 'table-cell' : 'none'};">
+                        <select onchange="updateCourse(${index}, 'courseType', this.value)"
+                                aria-label="Course type for row ${index + 1}">
+                            ${weightOptions.map(type => 
+                                `<option value="${type}" ${course.courseType === type ? 'selected' : ''}>${type}</option>`
+                            ).join('')}
+                        </select>
+                    </td>
+                    <td>
+                        <button class="btn btn-secondary btn-sm" 
+                                onclick="removeCourseRow(${index})"
+                                aria-label="Remove course ${course.name || 'row ' + (index + 1)}">
+                            Remove
+                        </button>
+                    </td>
+                `;
+                row.classList.add('course-row');
+                row.style.animationDelay = (index * 0.05) + 's';
+                tbody.appendChild(row);
+            });
+        }
+
+        toggleWeightColumn();
+    }
+
+    function updateCourse(index, field, value) {
+        const currentSem = getCurrentSemester();
+        if (currentSem && currentSem.courses[index]) {
+            currentSem.courses[index][field] = value;
+            calculateGPA();
+            calculateCumulativeGPA();
+            saveAppState();
+        }
+    }
+
+    function toggleWeightColumn() {
+        const weightColumn = document.getElementById('weightColumn');
+        const weightCells = document.querySelectorAll('.weight-column');
+        
+        if (appState.isWeighted) {
+            weightColumn.style.display = 'table-cell';
+            weightCells.forEach(cell => cell.style.display = 'table-cell');
+        } else {
+            weightColumn.style.display = 'none';
+            weightCells.forEach(cell => cell.style.display = 'none');
+        }
+    }
+
+    // === GPA CALCULATIONS ===
+    function calculateGPA() {
+        const currentSem = getCurrentSemester();
+        let totalPoints = 0;
+        let totalCredits = 0;
+
+        if (currentSem && currentSem.courses) {
+            currentSem.courses.forEach(course => {
+                if (course.credits > 0 && course.grade) {
+                    const points = gradePoints[course.grade] || 0;
+                    const weight = appState.isWeighted ? (courseWeights[course.courseType] || 1) : 1;
+                    const weightedPoints = points * weight;
+                    
+                    totalPoints += weightedPoints * course.credits;
+                    totalCredits += course.credits;
+                }
+            });
+        }
+
+        const gpa = totalCredits > 0 ? totalPoints / totalCredits : 0;
+
+        // Update UI
+        document.getElementById('semesterGPA').textContent = gpa.toFixed(2);
+        document.getElementById('totalCredits').textContent = totalCredits;
+        
+        updateGPAStatus(gpa);
+        
+        return { gpa, totalCredits };
+    }
+    
+    function calculateCumulativeGPA() {
+        let totalPoints = 0;
+        let totalCredits = 0;
+        
+        appState.semesters.forEach(semester => {
+            if (semester.courses) {
+                semester.courses.forEach(course => {
+                    if (course.credits > 0 && course.grade) {
+                        const points = gradePoints[course.grade] || 0;
+                        const weight = appState.isWeighted ? (courseWeights[course.courseType] || 1) : 1;
+                        const weightedPoints = points * weight;
+                        
+                        totalPoints += weightedPoints * course.credits;
+                        totalCredits += course.credits;
+                    }
+                });
+            }
+        });
+        
+        const cumulativeGPA = totalCredits > 0 ? totalPoints / totalCredits : 0;
+        
+        // Update UI
+        const element = document.getElementById('cumulativeGPA');
+        if (element) {
+            element.textContent = cumulativeGPA.toFixed(2);
+        }
+        
+        // Update target planner with current values
+        const currentGPAField = document.getElementById('currentGPA');
+        const currentCreditsField = document.getElementById('currentCredits');
+        if (currentGPAField) currentGPAField.value = cumulativeGPA.toFixed(2);
+        if (currentCreditsField) currentCreditsField.value = totalCredits;
+        
+        return { gpa: cumulativeGPA, totalCredits };
+    }
+
+    function updateGPAStatus(gpa) {
+        const statusElement = document.getElementById('gpaStatus');
+        let status, emoji;
+
+        if (gpa >= 3.7) {
+            status = "Excellent work!";
+            emoji = "🔥";
+        } else if (gpa >= 3.0) {
+            status = "Nice work!";
+            emoji = "💪";
+        } else if (gpa >= 2.0) {
+            status = "Keep pushing!";
+            emoji = "🙂";
+        } else if (gpa > 0) {
+            status = "You can improve!";
+            emoji = "🌱";
+        } else {
+            status = "Enter your courses to see your GPA";
+            emoji = "";
+        }
+
+        statusElement.textContent = `${emoji} ${status}`.trim();
+    }
+
+    // === TARGET GPA PLANNER ===
+    function calculateTargetGPA() {
+        const currentGPA = parseFloat(document.getElementById('currentGPA').value) || 0;
+        const currentCredits = parseFloat(document.getElementById('currentCredits').value) || 0;
+        const targetGPA = parseFloat(document.getElementById('targetGPA').value) || 0;
+        const upcomingCredits = parseFloat(document.getElementById('upcomingCredits').value) || 0;
+
+        const resultElement = document.getElementById('targetResult');
+        
+        if (!currentGPA || !targetGPA || !upcomingCredits) {
+            resultElement.textContent = "Please fill in all fields.";
+            resultElement.style.display = 'block';
+            return;
+        }
+
+        const totalCreditsNeeded = currentCredits + upcomingCredits;
+        const totalPointsNeeded = targetGPA * totalCreditsNeeded;
+        const currentTotalPoints = currentGPA * currentCredits;
+        const pointsNeeded = totalPointsNeeded - currentTotalPoints;
+        const requiredGPA = pointsNeeded / upcomingCredits;
+
+        let message;
+        if (requiredGPA > 4.0) {
+            const maxPossibleGPA = (currentTotalPoints + (4.0 * upcomingCredits)) / totalCreditsNeeded;
+            message = `❌ Target GPA of ${targetGPA.toFixed(2)} is not achievable. Maximum possible GPA: ${maxPossibleGPA.toFixed(2)}. Consider taking more credits or adjusting your target.`;
+        } else if (requiredGPA < 0) {
+            message = `✅ You've already exceeded your target! Your current GPA of ${currentGPA.toFixed(2)} will achieve ${targetGPA.toFixed(2)} even with all F's in upcoming courses.`;
+        } else {
+            const letterGrade = getClosestLetterGrade(requiredGPA);
+            message = `📊 To achieve a ${targetGPA.toFixed(2)} GPA, you need an average of ${requiredGPA.toFixed(2)} (approximately ${letterGrade}) in your upcoming ${upcomingCredits} credits.`;
+        }
+
+        resultElement.innerHTML = message;
+        resultElement.style.display = 'block';
+    }
+
+    function getClosestLetterGrade(gpa) {
+        const grades = [
+            { letter: 'A+', points: 4.0 },
+            { letter: 'A', points: 4.0 },
+            { letter: 'A-', points: 3.7 },
+            { letter: 'B+', points: 3.3 },
+            { letter: 'B', points: 3.0 },
+            { letter: 'B-', points: 2.7 },
+            { letter: 'C+', points: 2.3 },
+            { letter: 'C', points: 2.0 },
+            { letter: 'C-', points: 1.7 },
+            { letter: 'D+', points: 1.3 },
+            { letter: 'D', points: 1.0 },
+            { letter: 'F', points: 0.0 }
+        ];
+
+        let closest = grades[grades.length - 1];
+        for (const grade of grades) {
+            if (Math.abs(grade.points - gpa) < Math.abs(closest.points - gpa)) {
+                closest = grade;
+            }
+        }
+        return closest.letter;
+    }
+
+    // === CONVERTER ===
+    function convertPercentToGPA() {
+        const percent = parseFloat(document.getElementById('percentInput').value);
+        if (isNaN(percent)) return;
+
+        let gpa;
+        if (percent >= 97) gpa = 4.0;
+        else if (percent >= 93) gpa = 4.0;
+        else if (percent >= 90) gpa = 3.7;
+        else if (percent >= 87) gpa = 3.3;
+        else if (percent >= 83) gpa = 3.0;
+        else if (percent >= 80) gpa = 2.7;
+        else if (percent >= 77) gpa = 2.3;
+        else if (percent >= 73) gpa = 2.0;
+        else if (percent >= 70) gpa = 1.7;
+        else if (percent >= 67) gpa = 1.3;
+        else if (percent >= 65) gpa = 1.0;
+        else gpa = 0.0;
+
+        document.getElementById('gpaInput').value = gpa.toFixed(1);
+    }
+
+    function convertGPAToPercent() {
+        const gpa = parseFloat(document.getElementById('gpaInput').value);
+        if (isNaN(gpa)) return;
+
+        let percent;
+        if (gpa >= 4.0) percent = 95;
+        else if (gpa >= 3.7) percent = 91;
+        else if (gpa >= 3.3) percent = 88;
+        else if (gpa >= 3.0) percent = 84;
+        else if (gpa >= 2.7) percent = 81;
+        else if (gpa >= 2.3) percent = 78;
+        else if (gpa >= 2.0) percent = 74;
+        else if (gpa >= 1.7) percent = 71;
+        else if (gpa >= 1.3) percent = 68;
+        else if (gpa >= 1.0) percent = 65;
+        else percent = 50;
+
+        document.getElementById('percentInput').value = percent;
+    }
+
+    // === HISTORY MANAGEMENT ===
+    function saveSnapshot() {
+        const { gpa, totalCredits } = calculateGPA();
+        const snapshot = {
+            id: Date.now(),
+            name: `GPA Snapshot ${new Date().toLocaleDateString()}`,
+            timestamp: new Date().toISOString(),
+            gpa: gpa,
+            totalCredits: totalCredits,
+            courses: getCurrentSemester() ? [...getCurrentSemester().courses] : [],
+            isWeighted: appState.isWeighted
+        };
+
+        appState.history.unshift(snapshot);
+        saveAppState();
+        renderHistory();
+        renderChart();
+        
+        // Show confirmation
+        const statusElement = document.getElementById('gpaStatus');
+        const originalText = statusElement.textContent;
+        statusElement.textContent = '✅ Snapshot saved!';
+        setTimeout(() => {
+            statusElement.textContent = originalText;
+        }, 2000);
+    }
+
+    function loadSnapshot(id) {
+        const snapshot = appState.history.find(h => h.id === id);
+        if (snapshot) {
+            const currentSem = getCurrentSemester();
+            if (currentSem) {
+                currentSem.courses = [...snapshot.courses];
+            }
+            appState.isWeighted = snapshot.isWeighted;
+            document.getElementById('gpaMode').checked = appState.isWeighted;
+            
+            renderCoursesTable();
+            calculateGPA();
+            switchTab('calculator');
+            saveAppState();
+        }
+    }
+
+    function deleteSnapshot(id) {
+        appState.history = appState.history.filter(h => h.id !== id);
+        saveAppState();
+        renderHistory();
+        renderChart();
+    }
+
+    function renameSnapshot(id) {
+        const snapshot = appState.history.find(h => h.id === id);
+        if (snapshot) {
+            const newName = prompt('Enter new name:', snapshot.name);
+            if (newName && newName.trim()) {
+                snapshot.name = newName.trim();
+                saveAppState();
+                renderHistory();
+            }
+        }
+    }
+
+    function renderHistory() {
+        const historyList = document.getElementById('historyList');
+        
+        if (appState.history.length === 0) {
+            historyList.innerHTML = '<p style="text-align: center; color: var(--text-muted); padding: 40px;">No saved snapshots yet. Save your first snapshot from the Calculator tab!</p>';
+            return;
+        }
+
+        historyList.innerHTML = appState.history.map(snapshot => `
+            <div class="history-item">
+                <div class="history-info">
+                    <div class="history-name">${snapshot.name}</div>
+                    <div class="history-meta">
+                        ${new Date(snapshot.timestamp).toLocaleDateString()} • 
+                        GPA: ${snapshot.gpa.toFixed(2)} • 
+                        Credits: ${snapshot.totalCredits} • 
+                        ${snapshot.isWeighted ? 'Weighted' : 'Unweighted'}
+                    </div>
+                </div>
+                <div class="history-actions">
+                    <button class="btn btn-secondary btn-sm" onclick="loadSnapshot(${snapshot.id})">Load</button>
+                    <button class="btn btn-secondary btn-sm" onclick="renameSnapshot(${snapshot.id})">Rename</button>
+                    <button class="btn btn-secondary btn-sm" onclick="deleteSnapshot(${snapshot.id})">Delete</button>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    // === CHART RENDERING ===
+    function renderChart() {
+        const canvas = document.getElementById('gpaChart');
+        const ctx = canvas.getContext('2d');
+        const width = canvas.width;
+        const height = canvas.height;
+
+        // Clear canvas
+        ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--bg-card');
+        ctx.fillRect(0, 0, width, height);
+
+        if (appState.history.length < 2) {
+            // Show message when not enough data
+            ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--text-muted');
+            ctx.font = '16px system-ui';
+            ctx.textAlign = 'center';
+            ctx.fillText('Save at least 2 snapshots to see your GPA trend', width/2, height/2);
+            return;
+        }
+
+        // Sort history by timestamp
+        const sortedHistory = [...appState.history].sort((a, b) => 
+            new Date(a.timestamp) - new Date(b.timestamp)
+        );
+
+        // Calculate chart bounds
+        const margin = 40;
+        const chartWidth = width - 2 * margin;
+        const chartHeight = height - 2 * margin;
+
+        const maxGPA = Math.max(...sortedHistory.map(h => h.gpa), 4.0);
+        const minGPA = Math.max(0, Math.min(...sortedHistory.map(h => h.gpa)) - 0.5);
+
+        // Draw axes
+        ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--border-color');
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(margin, margin);
+        ctx.lineTo(margin, height - margin);
+        ctx.lineTo(width - margin, height - margin);
+        ctx.stroke();
+
+        // Draw GPA line
+        ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--text-primary');
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+
+        sortedHistory.forEach((snapshot, index) => {
+            const x = margin + (index / (sortedHistory.length - 1)) * chartWidth;
+            const y = height - margin - ((snapshot.gpa - minGPA) / (maxGPA - minGPA)) * chartHeight;
+            
+            if (index === 0) {
+                ctx.moveTo(x, y);
+            } else {
+                ctx.lineTo(x, y);
+            }
+
+            // Draw data points
+            ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--text-primary');
+            ctx.beginPath();
+            ctx.arc(x, y, 4, 0, 2 * Math.PI);
+            ctx.fill();
+        });
+
+        ctx.stroke();
+
+        // Draw labels
+        ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--text-secondary');
+        ctx.font = '12px system-ui';
+        ctx.textAlign = 'center';
+
+        // Y-axis labels (GPA values)
+        for (let i = 0; i <= 4; i++) {
+            const gpa = minGPA + (i / 4) * (maxGPA - minGPA);
+            const y = height - margin - (i / 4) * chartHeight;
+            ctx.textAlign = 'right';
+            ctx.fillText(gpa.toFixed(1), margin - 10, y + 4);
+        }
+
+        // X-axis labels (dates)
+        sortedHistory.forEach((snapshot, index) => {
+            const x = margin + (index / (sortedHistory.length - 1)) * chartWidth;
+            ctx.textAlign = 'center';
+            ctx.save();
+            ctx.translate(x, height - margin + 20);
+            ctx.rotate(-Math.PI / 4);
+            ctx.fillText(new Date(snapshot.timestamp).toLocaleDateString(), 0, 0);
+            ctx.restore();
+        });
+    }
+
+    // === EXPORT FUNCTIONS ===
+    function exportToPDF() {
+        const { gpa, totalCredits } = calculateGPA();
+        const content = `
+            GPA CALCULATION REPORT
+            Generated: ${new Date().toLocaleDateString()}
+            
+            SUMMARY
+            Semester GPA: ${gpa.toFixed(2)}
+            Total Credits: ${totalCredits}
+            Mode: ${appState.isWeighted ? 'Weighted' : 'Unweighted'}
+            
+            COURSES
+            ${(getCurrentSemester()?.courses || []).map((course, index) => 
+                `${index + 1}. ${course.name || 'Unnamed Course'}
+                   Credits: ${course.credits} | Grade: ${course.grade}${appState.isWeighted ? ` | Course Type: ${course.courseType}` : ''}`
+            ).join('\n')}
+            
+            Generated by GPA Calculator - https://gpacalc.app/
+        `;
+
+        const blob = new Blob([content], { type: 'text/plain' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `gpa-report-${new Date().toISOString().split('T')[0]}.txt`;
+        a.click();
+        URL.revokeObjectURL(url);
+    }
+
+    function exportToCSV() {
+        const { gpa, totalCredits } = calculateGPA();
+        const headers = ['Course Name', 'Credits', 'Grade'];
+        if (appState.isWeighted) headers.push('Weight');
+
+        const rows = [
+            headers,
+            ...(getCurrentSemester()?.courses || []).map(course => {
+                const row = [course.name || 'Unnamed Course', course.credits, course.grade];
+                if (appState.isWeighted) row.push(course.courseType);
+                return row;
+            }),
+            [],
+            ['Summary'],
+            ['Semester GPA', gpa.toFixed(2)],
+            ['Total Credits', totalCredits],
+            ['Mode', appState.isWeighted ? 'Weighted' : 'Unweighted']
+        ];
+
+        const csv = rows.map(row => 
+            row.map(cell => `"${cell}"`).join(',')
+        ).join('\n');
+
+        const blob = new Blob([csv], { type: 'text/csv' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `gpa-data-${new Date().toISOString().split('T')[0]}.csv`;
+        a.click();
+        URL.revokeObjectURL(url);
+    }
+
+    function generateShareableLink() {
+        const data = {
+            courses: getCurrentSemester()?.courses || [],
+            isWeighted: appState.isWeighted
+        };
+        const encoded = btoa(JSON.stringify(data));
+        const url = `${window.location.origin}${window.location.pathname}?data=${encoded}`;
+        
+        navigator.clipboard.writeText(url).then(() => {
+            const statusElement = document.getElementById('gpaStatus');
+            const originalText = statusElement.textContent;
+            statusElement.textContent = '🔗 Link copied to clipboard!';
+            setTimeout(() => {
+                statusElement.textContent = originalText;
+            }, 2000);
+        }).catch(() => {
+            prompt('Copy this link:', url);
+        });
+    }
+
+    function exportHistory() {
+        const data = {
+            history: appState.history,
+            exportDate: new Date().toISOString()
+        };
+        const json = JSON.stringify(data, null, 2);
+        const blob = new Blob([json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `gpa-history-${new Date().toISOString().split('T')[0]}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+    }
+
+    function importHistory(event) {
+        const file = event.target.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            try {
+                const data = JSON.parse(e.target.result);
+                if (data.history && Array.isArray(data.history)) {
+                    appState.history = [...appState.history, ...data.history];
+                    // Remove duplicates based on ID
+                    const seen = new Set();
+                    appState.history = appState.history.filter(item => {
+                        if (seen.has(item.id)) return false;
+                        seen.add(item.id);
+                        return true;
+                    });
+                    saveAppState();
+                    renderHistory();
+                    renderChart();
+                    alert('History imported successfully!');
+                } else {
+                    alert('Invalid file format');
+                }
+            } catch (error) {
+                alert('Error reading file');
+            }
+        };
+        reader.readAsText(file);
+    }
+
+    // === URL STATE MANAGEMENT ===
+    function loadFromURL() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const data = urlParams.get('data');
+        
+        if (data) {
+            try {
+                const decoded = JSON.parse(atob(data));
+                if (decoded.courses && Array.isArray(decoded.courses)) {
+                    const currentSem = getCurrentSemester();
+                    if (currentSem) {
+                        currentSem.courses = decoded.courses;
+                    }
+                    appState.isWeighted = decoded.isWeighted || false;
+                    document.getElementById('gpaMode').checked = appState.isWeighted;
+                    renderCoursesTable();
+                    calculateGPA();
+                }
+            } catch (error) {
+                console.warn('Invalid URL data');
+            }
+        }
+    }
+
+    // === LOCAL STORAGE ===
+    function saveAppState() {
+        const state = {
+            semesters: appState.semesters,
+            currentSemester: appState.currentSemester,
+            isWeighted: appState.isWeighted,
+            history: appState.history,
+            darkMode: appState.darkMode
+        };
+        localStorage.setItem('gpaCalc-state', JSON.stringify(state));
+    }
+
+    function loadAppState() {
+        const saved = localStorage.getItem('gpaCalc-state');
+        if (saved) {
+            try {
+                const state = JSON.parse(saved);
+                if (state.semesters) {
+                    appState.semesters = state.semesters;
+                    appState.currentSemester = state.currentSemester || 1;
+                } else {
+                    // Legacy format - convert old courses to first semester
+                    if (appState.semesters[0]) {
+                        appState.semesters[0].courses = state.courses || [];
+                    }
+                }
+                appState.isWeighted = state.isWeighted || false;
+                appState.history = state.history || [];
+                appState.darkMode = state.darkMode !== undefined ? state.darkMode : false;
+                
+                // Ensure the current semester exists
+                if (!getCurrentSemester()) {
+                    appState.currentSemester = appState.semesters[0]?.id || 1;
+                }
+                
+                document.getElementById('gpaMode').checked = appState.isWeighted;
+            } catch (error) {
+                console.warn('Error loading saved state');
+            }
+        }
+    }
+
+    // === FAQ MANAGEMENT ===
+    function toggleFAQ(button) {
+        const answer = button.nextElementSibling;
+        const isOpen = button.getAttribute('aria-expanded') === 'true';
+        
+        button.setAttribute('aria-expanded', !isOpen);
+        answer.classList.toggle('open');
+    }
+
+    // === KEYBOARD NAVIGATION ===
+    function handleKeyboardNavigation(event) {
+        // Handle Enter key on focused elements
+        if (event.key === 'Enter') {
+            const focused = document.activeElement;
+            if (focused.classList.contains('tab')) {
+                focused.click();
+            } else if (focused.classList.contains('btn')) {
+                focused.click();
+            } else if (focused.classList.contains('faq-question')) {
+                focused.click();
+            }
+        }
+
+        // Handle Escape key to close modals/dropdowns
+        if (event.key === 'Escape') {
+            // Close any open FAQ items
+            document.querySelectorAll('.faq-answer.open').forEach(answer => {
+                answer.classList.remove('open');
+                answer.previousElementSibling.setAttribute('aria-expanded', 'false');
+            });
+        }
+    }
+
+    // === SERVICE WORKER REGISTRATION ===
+    function registerServiceWorker() {
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('data:application/javascript;base64,' + btoa(`
+                const CACHE_NAME = 'gpa-calc-v1';
+                const urlsToCache = ['/'];
+
+                self.addEventListener('install', event => {
+                    event.waitUntil(
+                        caches.open(CACHE_NAME)
+                            .then(cache => cache.addAll(urlsToCache))
+                    );
+                });
+
+                self.addEventListener('fetch', event => {
+                    event.respondWith(
+                        caches.match(event.request)
+                            .then(response => {
+                                if (response) {
+                                    return response;
+                                }
+                                return fetch(event.request);
+                            })
+                    );
+                });
+            `)).catch(error => {
+                console.log('Service Worker registration failed:', error);
+            });
+        }
+    }
+
+    // === CREATIVE ENHANCEMENT FUNCTIONS ===
+    function addCourseTemplate(type) {
+        const templates = {
+            science: { name: 'Biology 101', credits: 4, grade: 'A', courseType: 'Regular' },
+            math: { name: 'Calculus I', credits: 4, grade: 'B+', courseType: 'Regular' },
+            english: { name: 'English Composition', credits: 3, grade: 'A-', courseType: 'Regular' },
+            ap: { name: 'AP Chemistry', credits: 4, grade: 'B+', courseType: 'AP/IB' },
+            elective: { name: 'Art History', credits: 3, grade: 'B', courseType: 'Regular' }
+        };
+        
+        const template = templates[type];
+        const currentSem = getCurrentSemester();
+        if (template && currentSem) {
+            currentSem.courses.push({ ...template });
+            renderCoursesTable();
+            calculateGPA();
+            calculateCumulativeGPA();
+            saveAppState();
+            
+            // Add sparkle effect
+            createSparkleEffect(event.target);
+        }
+    }
+
+    function updateGPAGauge(gpa) {
+        const gauge = document.getElementById('gpaGaugeProgress');
+        const circumference = 2 * Math.PI * 70; // radius is 70
+        const percentage = gpa / 4.0;
+        const dashArray = `${circumference * percentage} ${circumference}`;
+        
+        if (gauge) {
+            gauge.style.strokeDasharray = dashArray;
+        }
+    }
+
+    function showAchievementBadges(gpa, totalCredits) {
+        const badgeContainer = document.getElementById('achievementBadges');
+        const badges = [];
+        
+        if (gpa >= 4.0) badges.push('🏆 Perfect GPA');
+        else if (gpa >= 3.7) badges.push('🔥 High Achiever');
+        else if (gpa >= 3.5) badges.push('💪 Strong Student');
+        else if (gpa >= 3.0) badges.push('✨ Good Progress');
+        
+        if (totalCredits >= 120) badges.push('🎓 Senior Status');
+        else if (totalCredits >= 90) badges.push('📚 Junior Status');
+        else if (totalCredits >= 60) badges.push('📖 Sophomore Status');
+        else if (totalCredits >= 30) badges.push('🌱 Freshman Plus');
+        
+        const currentCourses = getCurrentSemester()?.courses || [];
+        if (currentCourses.length >= 10) badges.push('📋 Course Master');
+        if (currentCourses.length >= 6) badges.push('⚡ Multi-tasker');
+        
+        badgeContainer.innerHTML = badges.map((badge, index) => 
+            `<span class="achievement-badge" style="animation-delay: ${index * 0.1}s">${badge}</span>`
+        ).join('');
+    }
+
+    function toggleQuickCalc() {
+        const quickCalc = document.getElementById('quickCalc');
+        quickCalc.classList.toggle('active');
+    }
+
+    function updateQuickCalc() {
+        const grade1 = parseFloat(document.getElementById('quickGrade1').value) || 0;
+        const grade2 = parseFloat(document.getElementById('quickGrade2').value) || 0;
+        const grade3 = parseFloat(document.getElementById('quickGrade3').value) || 0;
+        
+        const validGrades = [grade1, grade2, grade3].filter(g => g > 0);
+        const average = validGrades.length > 0 ? 
+            validGrades.reduce((a, b) => a + b) / validGrades.length : 0;
+        
+        document.getElementById('quickResult').textContent = average.toFixed(2);
+    }
+
+    function addRandomCourse() {
+        const randomCourses = [
+            { name: 'Physics II', credits: 4, grade: 'B+' },
+            { name: 'Statistics', credits: 3, grade: 'A-' },
+            { name: 'Psychology 101', credits: 3, grade: 'A' },
+            { name: 'Chemistry Lab', credits: 2, grade: 'B' },
+            { name: 'World History', credits: 3, grade: 'B+' },
+            { name: 'Computer Science', credits: 4, grade: 'A-' },
+            { name: 'Philosophy', credits: 3, grade: 'B+' },
+            { name: 'Music Theory', credits: 2, grade: 'A' }
+        ];
+        
+        const randomCourse = randomCourses[Math.floor(Math.random() * randomCourses.length)];
+        const currentSem = getCurrentSemester();
+        if (currentSem) {
+            currentSem.courses.push({ ...randomCourse, courseType: 'Regular' });
+            renderCoursesTable();
+            calculateGPA();
+            calculateCumulativeGPA();
+            saveAppState();
+        }
+        
+        // Show notification
+        const statusElement = document.getElementById('gpaStatus');
+        const originalText = statusElement.textContent;
+        statusElement.textContent = `✨ Added ${randomCourse.name}!`;
+        setTimeout(() => {
+            statusElement.textContent = originalText;
+        }, 2000);
+    }
+
+    function celebrateGPA() {
+        const { gpa } = calculateGPA();
+        
+        if (gpa >= 3.5) {
+            createParticleExplosion();
+            
+            // Celebrate with status message
+            const statusElement = document.getElementById('gpaStatus');
+            const originalText = statusElement.textContent;
+            statusElement.textContent = `🎉 Amazing ${gpa.toFixed(2)} GPA! You're doing great!`;
+            setTimeout(() => {
+                statusElement.textContent = originalText;
+            }, 3000);
+        } else if (gpa > 0) {
+            // Encourage with motivational message
+            const statusElement = document.getElementById('gpaStatus');
+            const originalText = statusElement.textContent;
+            statusElement.textContent = `🌟 Keep it up! Every step counts toward your goals!`;
+            setTimeout(() => {
+                statusElement.textContent = originalText;
+            }, 3000);
+        } else {
+            // Motivate to start
+            const statusElement = document.getElementById('gpaStatus');
+            const originalText = statusElement.textContent;
+            statusElement.textContent = `🚀 Start your GPA journey by adding your first course!`;
+            setTimeout(() => {
+                statusElement.textContent = originalText;
+            }, 3000);
+        }
+    }
+
+    function createParticleExplosion() {
+        const container = document.querySelector('.enhanced-results');
+        
+        for (let i = 0; i < 12; i++) {
+            setTimeout(() => {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                
+                container.appendChild(particle);
+                
+                setTimeout(() => {
+                    if (particle.parentNode) {
+                        particle.parentNode.removeChild(particle);
+                    }
+                }, 2000);
+            }, i * 100);
+        }
+    }
+
+    function createSparkleEffect(element) {
+        const rect = element.getBoundingClientRect();
+        
+        for (let i = 0; i < 5; i++) {
+            setTimeout(() => {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.style.left = (rect.left + Math.random() * rect.width) + 'px';
+                sparkle.style.top = (rect.top + Math.random() * rect.height) + 'px';
+                sparkle.style.position = 'fixed';
+                sparkle.style.zIndex = '1001';
+                
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    if (sparkle.parentNode) {
+                        sparkle.parentNode.removeChild(sparkle);
+                    }
+                }, 1500);
+            }, i * 100);
+        }
+    }
+
+    // Override the original calculateGPA to include creative enhancements
+    const originalCalculateGPA = calculateGPA;
+    
+    calculateGPA = function() {
+        const result = originalCalculateGPA();
+        
+        // Update gauge and badges
+        updateGPAGauge(result.gpa);
+        showAchievementBadges(result.gpa, result.totalCredits);
+        
+        return result;
+    };
+
+    // Override renderCoursesTable to add animations
+    const originalRenderCoursesTable = renderCoursesTable;
+    
+    renderCoursesTable = function() {
+        originalRenderCoursesTable();
+        
+        // Add animation classes to new rows
+        const rows = document.querySelectorAll('#gradesTableBody tr');
+        rows.forEach((row, index) => {
+            row.classList.add('course-row');
+            row.style.animationDelay = (index * 0.05) + 's';
+        });
+    };
+
+    // === GLOBAL FUNCTIONS (called from inline event handlers) ===
+    window.updateCourse = updateCourse;
+    window.removeCourseRow = removeCourseRow;
+    window.loadSnapshot = loadSnapshot;
+    window.deleteSnapshot = deleteSnapshot;
+    window.renameSnapshot = renameSnapshot;
+    window.addCourseTemplate = addCourseTemplate;
+    window.toggleQuickCalc = toggleQuickCalc;
+    window.updateQuickCalc = updateQuickCalc;
+    window.addRandomCourse = addRandomCourse;
+    window.celebrateGPA = celebrateGPA;
+    window.switchSemester = switchSemester;
+    window.addSemester = addSemester;
+    </script>
+
+    <!-- Testing Checklist -->
+    <!--
+    TESTING CHECKLIST:
+    
+    ✅ Lighthouse Performance (Target: 95+)
+    - Run Lighthouse audit in Chrome DevTools
+    - Check First Contentful Paint < 1.5s
+    - Check Largest Contentful Paint < 2.5s
+    - Check Cumulative Layout Shift < 0.1
+    
+    ✅ Lighthouse SEO (Target: 95+)
+    - Verify meta description is present and descriptive
+    - Check that all images have alt text
+    - Ensure proper heading hierarchy (h1 → h2 → h3)
+    - Validate structured data with Google's Rich Results Test
+    
+    ✅ Lighthouse Accessibility (Target: 95+)
+    - All interactive elements are keyboard accessible
+    - All form inputs have labels
+    - Color contrast meets WCAG AA standards
+    - Screen reader announcements work with aria-live
+    
+    ✅ Keyboard Navigation
+    - Tab through all interactive elements in logical order
+    - Enter key triggers primary actions
+    - Escape key closes modals/dropdowns
+    - Focus indicators are visible
+    
+    ✅ Export Functionality
+    - PDF export generates readable report
+    - CSV export includes all course data
+    - JSON import/export preserves history
+    - Share link copies to clipboard and restores state
+    
+    ✅ Responsive Design
+    - Test on mobile (320px width minimum)
+    - Test on tablet (768px width)
+    - Test on desktop (1200px+ width)
+    - All text remains readable at all sizes
+    
+    ✅ Offline Functionality
+    - Service worker caches app shell
+    - App loads when offline
+    - Last saved state is accessible offline
+    
+    ✅ Theme Switching
+    - Dark/light mode toggle works
+    - Respects system preference
+    - Theme persists across sessions
+    
+    ✅ GPA Calculations
+    - Unweighted mode calculates correctly
+    - Weighted mode applies multipliers
+    - Target planner provides accurate results
+    - Converter matches standard grade scales
+    
+    ✅ Cross-browser Testing
+    - Chrome (Chromium-based)
+    - Firefox
+    - Safari
+    - Edge
+    -->
+</body>
+</html>
